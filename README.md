@@ -1,16 +1,15 @@
-# my_app
+**MAX V** — это мобильное приложение (Android, Flutter), созданное с одной единственной целью: **сделать вас невидимым для Макса**. Хватит терпеть слежку
 
-A new Flutter project.
+## 📱 О проекте
 
-## Getting Started
+Это нативное Android-приложение, написанное на **Flutter**. Оно использует использует web версию max и блокирует любые попытки доступа через js, чтобы обеспечить максимальный уровень приватности.
 
-This project is a starting point for a Flutter application.
+## P.s.
 
-A few resources to get you started if this is your first Flutter project:
+Да, приложение лагает, да ничего с этим не поделать(тк это web версия на телефоне). Также лагает GUI(также не работают стикеры и эмоджи). Да, можно убрать оптимизацию и вернуть их, а также исправить проблему с UI, но в таком случае некоторые устройства могут начать греться, так что пришлось чем-то жертвовать.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## НО
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Если у вас есть идея, как это улучшить или исправить, то с радостью посмотрю ваш форк. 
+
+Если что это приложение сделано для того, чтобы максимально минимизировать слежку, именно поэтому вы не можете скачать, отправить изображение или файл.
